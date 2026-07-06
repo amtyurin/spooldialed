@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SpoolDialed — Privacy Policy</title>
+<meta name="description" content="SpoolDialed privacy policy: the app collects nothing, and no photo or data ever leaves your device.">
+<style>
+  :root { color-scheme: light dark; --bg:#ffffff; --ink:#1a1f26; --soft:#4a5563; --muted:#6b7686; --rule:#e4e7ec; --accent:#c2500d; --card:#f7f8fa; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#0f1319; --ink:#e7edf4; --soft:#b7c1cd; --muted:#8a94a2; --rule:#232c37; --accent:#f97e3c; --card:#161d26; } }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; -webkit-font-smoothing:antialiased; }
+  main { max-width:760px; margin:0 auto; padding:clamp(28px,5vw,64px) clamp(20px,5vw,32px) 80px; }
+  .eyebrow { font-size:.75rem; letter-spacing:.14em; text-transform:uppercase; color:var(--accent); font-weight:700; margin:0 0 10px; }
+  h1 { font-size:clamp(1.7rem,4vw,2.3rem); line-height:1.12; letter-spacing:-.02em; margin:0 0 .35em; }
+  .meta { color:var(--muted); font-size:.92rem; margin:0 0 8px; }
+  .lead { font-size:1.08rem; color:var(--soft); border-left:3px solid var(--accent); padding:2px 0 2px 16px; margin:24px 0; }
+  h2 { font-size:1.2rem; letter-spacing:-.01em; margin:2em 0 .4em; }
+  p, li { color:var(--soft); } p { margin:.6em 0; }
+  strong { color:var(--ink); }
+  ul { padding-left:1.2em; } li { margin:.35em 0; }
+  hr { border:none; border-top:1px solid var(--rule); margin:2.4em 0; }
+  a { color:var(--accent); }
+  footer { color:var(--muted); font-size:.9rem; margin-top:2em; }
+  code { font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:.9em; background:var(--card); padding:.1em .35em; border-radius:4px; }
+</style>
+</head>
+<body>
+<main>
+  <p class="eyebrow">SpoolDialed</p>
+  <h1>Privacy Policy</h1>
+  <p class="meta">Effective 5 July 2026</p>
+
+  <p class="lead">SpoolDialed processes your calibration photos entirely on your device. Your photos and tuning data never leave your iPhone. We have no servers, no accounts, and we collect no personal information.</p>
+
+  <h2>What we collect</h2>
+  <p><strong>Nothing.</strong> SpoolDialed has no account, no sign-in, makes no network calls, and includes no analytics or advertising software. Our App Store privacy label is <strong>“Data Not Collected.”</strong></p>
+
+  <h2>Camera</h2>
+  <p>The camera is used only to photograph your calibration print so the app can read the slicer value from it on your device. The photo is stored only in the app’s private storage on your iPhone and is never uploaded.</p>
+
+  <h2>Photo library</h2>
+  <p>If you import an existing photo, SpoolDialed reads only the single image you choose, using the system photo picker. Nothing else in your library is accessed, and the imported image is never uploaded.</p>
+
+  <h2>On-device processing</h2>
+  <p>The calibration reader runs entirely on your device using Apple’s Vision framework and classical computer vision. <strong>No image ever leaves your device.</strong></p>
+
+  <h2>Your tuning data</h2>
+  <p>Your spools, calibration values, and history are stored only on your device. You control them: export to CSV/JSON is user-initiated, deleting a spool removes its data and any associated images, and deleting the app removes everything.</p>
+
+  <h2>No third parties</h2>
+  <p>SpoolDialed contains no third-party SDKs, no tracking, and no ads. There is no advertising identifier, and the app displays no App Tracking Transparency prompt because it performs no tracking.</p>
+
+  <h2>Purchases</h2>
+  <p>The optional one-time “SpoolDialed Pro” unlock is processed by Apple through the App Store. The app never sees or stores your payment details.</p>
+
+  <h2>Children</h2>
+  <p>SpoolDialed is a maker tool and is not directed at children. It collects no personal information from anyone.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>If this policy changes materially, we will update the effective date above and reflect the change here.</p>
+  <!--
+    v2 NOTE (do NOT ship until the optional AI temp-tower judge ships): when "Ask AI to judge
+    surface quality" is added, insert a clearly-dated section here disclosing that a cropped,
+    EXIF-stripped, down-scaled image + the temperature labels are sent to spooldialed-api.cpmtek.com
+    and to Anthropic, are not stored, and that the feature is opt-in per use. Also update the App
+    Store privacy label (User Content / App Functionality). See docs/APP_STORE_PUBLISHING_GUIDE.md §5, §8.
+  -->
+
+  <hr>
+  <h2>Contact</h2>
+  <p>Questions about your privacy? Email <a href="mailto:support@cpmtek.com">support@cpmtek.com</a>.</p>
+  <footer>SpoolDialed is developed by cpmtek. See also our <a href="terms-of-use.html">Terms of Use</a> and <a href="support.html">Support</a> page.</footer>
+</main>
+</body>
+</html>
